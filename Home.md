@@ -1,1 +1,1 @@
-![](https://i.ibb.co/qD2mnwL/testguru.png)
+![](https://i.ibb.co/hs9B2b8/testguru.png)
